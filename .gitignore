@@ -1,0 +1,30 @@
+# ===== Godot 4 =====
+# 에디터 캐시/임포트 데이터 (자동 재생성됨)
+.godot/
+# 임포트 시 생성되는 번역 바이너리
+*.translation
+# 내보내기 설정 (키스토어 경로/비밀번호 등 민감 정보 포함 가능)
+export_presets.cfg
+# 빌드 결과물
+/android/
+/build/
+/export/
+*.apk
+*.aab
+
+# ===== 로컬 설정 / 비밀 정보 =====
+# 로컬 사용자 설정 (Supabase 키 등 저장 시)
+config.cfg
+.env
+.env.*
+*.keystore
+*.jks
+
+# ===== IDE / OS =====
+.vs/
+.vscode/
+*.slnx
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
